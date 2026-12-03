@@ -12,7 +12,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
 
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
     <!-- Barra sutil de progreso de lectura -->
@@ -171,8 +171,17 @@
                     <p class="section-subtitle">Toca cualquier fotografía para verla en detalle y recorrer nuestro álbum.</p>
                 </div>
 
+                <!-- Filtros de álbum animados -->
+                <div class="album-filters reveal" role="tablist" aria-label="Filtrar recuerdos por momento">
+                    <button type="button" class="filter-pill active" data-filter="all" role="tab" aria-selected="true">Todos <span class="filter-count">22</span></button>
+                    <button type="button" class="filter-pill" data-filter="nosotros" role="tab" aria-selected="false">Nosotros <span class="filter-count">8</span></button>
+                    <button type="button" class="filter-pill" data-filter="valledupar" role="tab" aria-selected="false">Valledupar · 29 Jun <span class="filter-count">6</span></button>
+                    <button type="button" class="filter-pill" data-filter="carnavales" role="tab" aria-selected="false">Carnavales 2026 <span class="filter-count">1</span></button>
+                    <button type="button" class="filter-pill" data-filter="puerto-mocho" role="tab" aria-selected="false">Puerto Mocho · 25 Ene <span class="filter-count">7</span></button>
+                </div>
+
                 <div class="polaroid-grid" id="polaroid-grid">
-                    <figure class="polaroid reveal" data-tilt="-1.6">
+                    <figure data-album="nosotros" class="polaroid reveal" data-tilt="-1.6">
                         <button type="button" class="polaroid-trigger" data-lightbox-index="0" aria-label="Abrir foto 1: Contigo todo es hogar">
                             <div class="polaroid-img-wrap ratio-square">
                                 <img src="img/1.jpg" alt="Fiorella y Reinaldo abrazados" loading="lazy" style="object-position: center 22%;">
@@ -181,7 +190,7 @@
                         </button>
                     </figure>
 
-                    <figure class="polaroid reveal reveal-delay-1" data-tilt="1.4">
+                    <figure data-album="nosotros" class="polaroid reveal reveal-delay-1" data-tilt="1.4">
                         <button type="button" class="polaroid-trigger" data-lightbox-index="1" aria-label="Abrir foto 2: Sonrisas que iluminan">
                             <div class="polaroid-img-wrap ratio-square">
                                 <img src="img/2.jpg" alt="Fiorella y Reinaldo sonriendo juntos" loading="lazy" style="object-position: center 25%;">
@@ -190,7 +199,7 @@
                         </button>
                     </figure>
 
-                    <figure class="polaroid polaroid-tall reveal reveal-delay-2" data-tilt="-1.1">
+                    <figure data-album="nosotros" class="polaroid polaroid-tall reveal reveal-delay-2" data-tilt="-1.1">
                         <button type="button" class="polaroid-trigger" data-lightbox-index="2" aria-label="Abrir foto 3: Nuestra complicidad">
                             <div class="polaroid-img-wrap ratio-portrait">
                                 <img src="img/3.jpg" alt="Selfie alegre de Fiorella y Reinaldo" loading="lazy" style="object-position: center 20%;">
@@ -199,7 +208,7 @@
                         </button>
                     </figure>
 
-                    <figure class="polaroid reveal" data-tilt="1.7">
+                    <figure data-album="nosotros" class="polaroid reveal" data-tilt="1.7">
                         <button type="button" class="polaroid-trigger" data-lightbox-index="3" aria-label="Abrir foto 4: Abrazos que curan">
                             <div class="polaroid-img-wrap ratio-square">
                                 <img src="img/4.jpg" alt="Fiorella apoyada en el hombro de Reinaldo" loading="lazy" style="object-position: center 20%;">
@@ -208,7 +217,7 @@
                         </button>
                     </figure>
 
-                    <figure class="polaroid reveal reveal-delay-1" data-tilt="-1.4">
+                    <figure data-album="nosotros" class="polaroid reveal reveal-delay-1" data-tilt="-1.4">
                         <button type="button" class="polaroid-trigger" data-lightbox-index="4" aria-label="Abrir foto 5: Cada paseo juntos">
                             <div class="polaroid-img-wrap ratio-portrait-soft">
                                 <img src="img/5.png" alt="Fiorella y Reinaldo paseando" loading="lazy" style="object-position: center 28%;">
@@ -217,7 +226,7 @@
                         </button>
                     </figure>
 
-                    <figure class="polaroid reveal reveal-delay-2" data-tilt="1.2">
+                    <figure data-album="nosotros" class="polaroid reveal reveal-delay-2" data-tilt="1.2">
                         <button type="button" class="polaroid-trigger" data-lightbox-index="5" aria-label="Abrir foto 6: Tardes favoritas">
                             <div class="polaroid-img-wrap ratio-portrait-soft">
                                 <img src="img/6.png" alt="Fiorella y Reinaldo compartiendo una tarde" loading="lazy" style="object-position: center 30%;">
@@ -226,7 +235,7 @@
                         </button>
                     </figure>
 
-                    <figure class="polaroid reveal" data-tilt="-0.9">
+                    <figure data-album="nosotros" class="polaroid reveal" data-tilt="-0.9">
                         <button type="button" class="polaroid-trigger" data-lightbox-index="6" aria-label="Abrir foto 7: Siempre nosotros">
                             <div class="polaroid-img-wrap ratio-portrait-soft">
                                 <img src="img/7.png" alt="Fiorella y Reinaldo juntos" loading="lazy" style="object-position: center 26%;">
@@ -235,7 +244,7 @@
                         </button>
                     </figure>
 
-                    <figure class="polaroid reveal reveal-delay-1" data-tilt="1.4">
+                    <figure data-album="nosotros" class="polaroid reveal reveal-delay-1" data-tilt="1.4">
                         <button type="button" class="polaroid-trigger" data-lightbox-index="7" aria-label="Abrir foto 8: Noches contigo">
                             <div class="polaroid-img-wrap ratio-portrait-soft">
                                 <img src="img/8.jpg" alt="Selfie nocturna de Fiorella y Reinaldo" loading="lazy" style="object-position: center 25%;">
@@ -244,7 +253,7 @@
                         </button>
                     </figure>
 
-                    <figure class="polaroid reveal reveal-delay-2" data-tilt="-1.1">
+                    <figure data-album="valledupar" class="polaroid reveal reveal-delay-2" data-tilt="-1.1">
                         <button type="button" class="polaroid-trigger" data-lightbox-index="8" aria-label="Abrir foto 9: Viaje a Valledupar · 29 de junio">
                             <div class="polaroid-img-wrap ratio-portrait-soft">
                                 <img src="img/9.jpg" alt="Fiorella y Reinaldo frente a las letras de Valledupar" loading="lazy" style="object-position: center 45%;">
@@ -253,7 +262,7 @@
                         </button>
                     </figure>
 
-                    <figure class="polaroid reveal" data-tilt="1.3">
+                    <figure data-album="valledupar" class="polaroid reveal" data-tilt="1.3">
                         <button type="button" class="polaroid-trigger" data-lightbox-index="9" aria-label="Abrir foto 10: Noche en Valledupar">
                             <div class="polaroid-img-wrap ratio-portrait-soft">
                                 <img src="img/10.jpg" alt="Selfie nocturna en Valledupar" loading="lazy" style="object-position: center 40%;">
@@ -262,7 +271,7 @@
                         </button>
                     </figure>
 
-                    <figure class="polaroid reveal reveal-delay-1" data-tilt="-0.8">
+                    <figure data-album="valledupar" class="polaroid reveal reveal-delay-1" data-tilt="-0.8">
                         <button type="button" class="polaroid-trigger" data-lightbox-index="10" aria-label="Abrir foto 11: Monumento a Rafael Escalona">
                             <div class="polaroid-img-wrap ratio-portrait-soft">
                                 <img src="img/11.jpg" alt="Monumento a Rafael Escalona en Valledupar" loading="lazy" style="object-position: center 35%;">
@@ -271,7 +280,7 @@
                         </button>
                     </figure>
 
-                    <figure class="polaroid reveal reveal-delay-2" data-tilt="1.2">
+                    <figure data-album="valledupar" class="polaroid reveal reveal-delay-2" data-tilt="1.2">
                         <button type="button" class="polaroid-trigger" data-lightbox-index="11" aria-label="Abrir foto 12: Monumento a Lorenzo Morales">
                             <div class="polaroid-img-wrap ratio-portrait-soft">
                                 <img src="img/12.jpg" alt="Monumento a Lorenzo Morales en Valledupar" loading="lazy" style="object-position: center 35%;">
@@ -280,7 +289,7 @@
                         </button>
                     </figure>
 
-                    <figure class="polaroid reveal" data-tilt="-1.3">
+                    <figure data-album="valledupar" class="polaroid reveal" data-tilt="-1.3">
                         <button type="button" class="polaroid-trigger" data-lightbox-index="12" aria-label="Abrir foto 13: Con Kaleth Morales">
                             <div class="polaroid-img-wrap ratio-portrait-soft">
                                 <img src="img/13.jpg" alt="Reinaldo junto a la estatua de Kaleth Morales" loading="lazy" style="object-position: center 25%;">
@@ -289,7 +298,7 @@
                         </button>
                     </figure>
 
-                    <figure class="polaroid reveal reveal-delay-1" data-tilt="1.0">
+                    <figure data-album="valledupar" class="polaroid reveal reveal-delay-1" data-tilt="1.0">
                         <button type="button" class="polaroid-trigger" data-lightbox-index="13" aria-label="Abrir foto 14: Los Juglares en Valledupar">
                             <div class="polaroid-img-wrap ratio-portrait-soft">
                                 <img src="img/14.jpg" alt="Fiorella y Reinaldo con sombrero vueltiao en el monumento de los juglares" loading="lazy" style="object-position: center 35%;">
@@ -298,7 +307,7 @@
                         </button>
                     </figure>
 
-                    <figure class="polaroid reveal reveal-delay-2" data-tilt="-1.2">
+                    <figure data-album="carnavales" class="polaroid reveal reveal-delay-2" data-tilt="-1.2">
                         <button type="button" class="polaroid-trigger" data-lightbox-index="14" aria-label="Abrir foto 15: Carnavales 2026">
                             <div class="polaroid-img-wrap ratio-portrait-soft">
                                 <img src="img/15.jpg" alt="Fiorella y Reinaldo disfrutando los Carnavales 2026" loading="lazy" style="object-position: center 30%;">
@@ -307,7 +316,7 @@
                         </button>
                     </figure>
 
-                    <figure class="polaroid reveal" data-tilt="1.1">
+                    <figure data-album="puerto-mocho" class="polaroid reveal" data-tilt="1.1">
                         <button type="button" class="polaroid-trigger" data-lightbox-index="15" aria-label="Abrir foto 16: Rumbo a Puerto Mocho">
                             <div class="polaroid-img-wrap ratio-portrait-soft">
                                 <img src="img/16.jpg" alt="Fiorella y Reinaldo en el tren rumbo a Puerto Mocho" loading="lazy" style="object-position: center 25%;">
@@ -316,7 +325,7 @@
                         </button>
                     </figure>
 
-                    <figure class="polaroid reveal reveal-delay-1" data-tilt="-1.0">
+                    <figure data-album="puerto-mocho" class="polaroid reveal reveal-delay-1" data-tilt="-1.0">
                         <button type="button" class="polaroid-trigger" data-lightbox-index="16" aria-label="Abrir foto 17: Playa de Puerto Mocho">
                             <div class="polaroid-img-wrap ratio-portrait-soft">
                                 <img src="img/17.jpg" alt="Vista de la playa y el letrero de Puerto Mocho" loading="lazy" style="object-position: center 55%;">
@@ -325,7 +334,7 @@
                         </button>
                     </figure>
 
-                    <figure class="polaroid reveal reveal-delay-2" data-tilt="0.9">
+                    <figure data-album="puerto-mocho" class="polaroid reveal reveal-delay-2" data-tilt="0.9">
                         <button type="button" class="polaroid-trigger" data-lightbox-index="17" aria-label="Abrir foto 18: El río desde el tren">
                             <div class="polaroid-img-wrap ratio-portrait-soft">
                                 <img src="img/18.jpg" alt="Vista del río desde el tren turístico de Puerto Mocho" loading="lazy" style="object-position: center 50%;">
@@ -334,7 +343,7 @@
                         </button>
                     </figure>
 
-                    <figure class="polaroid reveal" data-tilt="-1.3">
+                    <figure data-album="puerto-mocho" class="polaroid reveal" data-tilt="-1.3">
                         <button type="button" class="polaroid-trigger" data-lightbox-index="18" aria-label="Abrir foto 19: De la mano en la arena">
                             <div class="polaroid-img-wrap ratio-portrait-soft">
                                 <img src="img/19.jpg" alt="Sombras de Fiorella y Reinaldo tomados de la mano en la arena" loading="lazy" style="object-position: center 50%;">
@@ -343,7 +352,7 @@
                         </button>
                     </figure>
 
-                    <figure class="polaroid reveal reveal-delay-1" data-tilt="1.4">
+                    <figure data-album="puerto-mocho" class="polaroid reveal reveal-delay-1" data-tilt="1.4">
                         <button type="button" class="polaroid-trigger" data-lightbox-index="19" aria-label="Abrir foto 20: Bajo la palmera">
                             <div class="polaroid-img-wrap ratio-portrait-soft">
                                 <img src="img/20.jpg" alt="Selfie de Fiorella y Reinaldo bajo la palmera en Puerto Mocho" loading="lazy" style="object-position: center 30%;">
@@ -352,7 +361,7 @@
                         </button>
                     </figure>
 
-                    <figure class="polaroid reveal reveal-delay-2" data-tilt="-0.9">
+                    <figure data-album="puerto-mocho" class="polaroid reveal reveal-delay-2" data-tilt="-0.9">
                         <button type="button" class="polaroid-trigger" data-lightbox-index="20" aria-label="Abrir foto 21: En el columpio frente al mar">
                             <div class="polaroid-img-wrap ratio-portrait-soft">
                                 <img src="img/21.jpg" alt="Fiorella y Reinaldo en el columpio frente al mar en Puerto Mocho" loading="lazy" style="object-position: center 35%;">
@@ -361,7 +370,7 @@
                         </button>
                     </figure>
 
-                    <figure class="polaroid reveal" data-tilt="1.2">
+                    <figure data-album="puerto-mocho" class="polaroid reveal" data-tilt="1.2">
                         <button type="button" class="polaroid-trigger" data-lightbox-index="21" aria-label="Abrir foto 22: Atardecer en Puerto Mocho">
                             <div class="polaroid-img-wrap ratio-portrait-soft">
                                 <img src="img/22.jpg" alt="Atardecer en Puerto Mocho" loading="lazy" style="object-position: center 50%;">
@@ -521,6 +530,6 @@
         </div>
     </div>
 
-    <script src="script.js"></script>
+    <script src="assets/js/script.js"></script>
 </body>
 </html>

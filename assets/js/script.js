@@ -537,6 +537,44 @@
   }
 
   /* ========================================================================
+     FILTROS DE ÁLBUM CON ANIMACIÓN SUAVE
+     ======================================================================== */
+  function initAlbumFilters() {
+    const filterButtons = document.querySelectorAll('.filter-pill');
+    const polaroids = document.querySelectorAll('.polaroid[data-album]');
+    if (!filterButtons.length || !polaroids.length) return;
+
+    filterButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const filter = btn.dataset.filter;
+
+        filterButtons.forEach((b) => {
+          b.classList.remove('active');
+          b.setAttribute('aria-selected', 'false');
+        });
+        btn.classList.add('active');
+        btn.setAttribute('aria-selected', 'true');
+
+        let visibleIndex = 0;
+        polaroids.forEach((card) => {
+          const match = filter === 'all' || card.dataset.album === filter;
+          if (match) {
+            card.classList.remove('is-filtered-out');
+            card.style.animationDelay = `${Math.min(visibleIndex * 45, 360)}ms`;
+            card.classList.remove('is-filtering-in');
+            void card.offsetWidth;
+            card.classList.add('is-filtering-in');
+            visibleIndex += 1;
+          } else {
+            card.classList.add('is-filtered-out');
+            card.classList.remove('is-filtering-in');
+          }
+        });
+      });
+    });
+  }
+
+  /* ========================================================================
      INICIALIZACIÓN
      ======================================================================== */
   document.addEventListener('DOMContentLoaded', () => {
@@ -545,6 +583,7 @@
     initAmbientPetals();
     initLovePulseButton();
     initLightbox();
+    initAlbumFilters();
     initSupportSection();
     initEnvelopeLetter();
   });
