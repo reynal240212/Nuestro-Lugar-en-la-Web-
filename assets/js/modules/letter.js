@@ -1,6 +1,6 @@
 export function initEnvelopeLetter(prefersReducedMotion) {
   const stage = document.getElementById('envelope-stage');
-  const envelope = document.getElementById('envelope-card');
+  const envelope = document.getElementById('envelope');
   const letterSheet = document.getElementById('letter-sheet');
   const closeBtn = document.getElementById('close-letter-btn');
 
