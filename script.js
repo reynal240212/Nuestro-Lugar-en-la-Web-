@@ -15,6 +15,12 @@
     { src: 'img/6.png', alt: 'Fiorella y Reinaldo compartiendo una tarde', caption: 'Tardes favoritas' },
     { src: 'img/7.png', alt: 'Fiorella y Reinaldo juntos', caption: 'Siempre nosotros' },
     { src: 'img/8.jpg', alt: 'Selfie nocturna de Fiorella y Reinaldo', caption: 'Noches contigo' },
+    { src: 'img/9.jpg', alt: 'Fiorella y Reinaldo frente a las letras de Valledupar', caption: 'Viaje a Valledupar · 29 de junio' },
+    { src: 'img/10.jpg', alt: 'Selfie nocturna en Valledupar', caption: 'Noche en Valledupar' },
+    { src: 'img/11.jpg', alt: 'Monumento a Rafael Escalona en Valledupar', caption: 'Rafael Escalona · Valledupar' },
+    { src: 'img/12.jpg', alt: 'Monumento a Lorenzo Morales en Valledupar', caption: 'Lorenzo Morales · Valledupar' },
+    { src: 'img/13.jpg', alt: 'Reinaldo junto a la estatua de Kaleth Morales', caption: 'Con Kaleth Morales · Valledupar' },
+    { src: 'img/14.jpg', alt: 'Fiorella y Reinaldo con sombrero vueltiao en el monumento de los juglares', caption: 'Los Juglares · Valledupar' },
   ];
 
   const SUPPORT_NOTES = [
