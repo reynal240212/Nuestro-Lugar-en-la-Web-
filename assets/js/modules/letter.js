@@ -25,15 +25,21 @@ export function initEnvelopeLetter(prefersReducedMotion) {
   function closeEnvelope() {
     if (isAnimating || !stage.classList.contains('is-open')) return;
     isAnimating = true;
+
+    // 1. La carta vuelve suavemente hacia el sobre
     stage.classList.remove('is-open');
     letterSheet.setAttribute('aria-hidden', 'true');
-    envelope.classList.remove('opening');
     envelope.setAttribute('aria-expanded', 'false');
 
+    // 2. Luego se cierra la solapa y vuelve el sello de lacre
     setTimeout(() => {
-      isAnimating = false;
+      envelope.classList.remove('opening');
       envelope.scrollIntoView({ behavior: prefersReducedMotion ? 'auto' : 'smooth', block: 'center' });
-    }, 300);
+
+      setTimeout(() => {
+        isAnimating = false;
+      }, prefersReducedMotion ? 10 : 380);
+    }, prefersReducedMotion ? 10 : 420);
   }
 
   envelope.addEventListener('click', openEnvelope);
