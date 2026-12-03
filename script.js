@@ -22,6 +22,13 @@
     { src: 'img/13.jpg', alt: 'Reinaldo junto a la estatua de Kaleth Morales', caption: 'Con Kaleth Morales · Valledupar' },
     { src: 'img/14.jpg', alt: 'Fiorella y Reinaldo con sombrero vueltiao en el monumento de los juglares', caption: 'Los Juglares · Valledupar' },
     { src: 'img/15.jpg', alt: 'Fiorella y Reinaldo disfrutando los Carnavales 2026', caption: 'Carnavales 2026' },
+    { src: 'img/16.jpg', alt: 'Fiorella y Reinaldo en el tren rumbo a Puerto Mocho', caption: 'Rumbo a Puerto Mocho · 25 de enero' },
+    { src: 'img/17.jpg', alt: 'Vista de la playa y el letrero de Puerto Mocho', caption: 'Puerto Mocho · 25 de enero' },
+    { src: 'img/18.jpg', alt: 'Vista del río desde el tren turístico de Puerto Mocho', caption: 'Camino al mar · Puerto Mocho' },
+    { src: 'img/19.jpg', alt: 'Sombras de Fiorella y Reinaldo tomados de la mano en la arena', caption: 'De la mano en la arena' },
+    { src: 'img/20.jpg', alt: 'Selfie de Fiorella y Reinaldo bajo la palmera en Puerto Mocho', caption: 'Bajo la palmera · Puerto Mocho' },
+    { src: 'img/21.jpg', alt: 'Fiorella y Reinaldo en el columpio frente al mar en Puerto Mocho', caption: 'Frente al mar · Puerto Mocho' },
+    { src: 'img/22.jpg', alt: 'Atardecer en Puerto Mocho', caption: 'Atardecer en Puerto Mocho' },
   ];
 
   const SUPPORT_NOTES = [
