@@ -21,6 +21,7 @@
     { src: 'img/12.jpg', alt: 'Monumento a Lorenzo Morales en Valledupar', caption: 'Lorenzo Morales · Valledupar' },
     { src: 'img/13.jpg', alt: 'Reinaldo junto a la estatua de Kaleth Morales', caption: 'Con Kaleth Morales · Valledupar' },
     { src: 'img/14.jpg', alt: 'Fiorella y Reinaldo con sombrero vueltiao en el monumento de los juglares', caption: 'Los Juglares · Valledupar' },
+    { src: 'img/15.jpg', alt: 'Fiorella y Reinaldo disfrutando los Carnavales 2026', caption: 'Carnavales 2026' },
   ];
 
   const SUPPORT_NOTES = [
