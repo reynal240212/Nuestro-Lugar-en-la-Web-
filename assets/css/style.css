@@ -1682,3 +1682,110 @@ h3 {
 .polaroid:hover::after {
   border-color: rgba(193, 150, 99, 0.45);
 }
+
+
+/* ==========================================================================
+   LÍNEA DEL TIEMPO EDITORIAL (CAPÍTULO III · NUESTRA HISTORIA)
+   ========================================================================== */
+.timeline {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+  padding-left: 2.5rem;
+  margin-top: 2rem;
+}
+
+.timeline::before {
+  content: "";
+  position: absolute;
+  left: 15px;
+  top: 8px;
+  bottom: 8px;
+  width: 2px;
+  background: linear-gradient(180deg, var(--gold), var(--rose), var(--wine));
+  opacity: 0.35;
+}
+
+.timeline-item {
+  position: relative;
+}
+
+.timeline-dot {
+  position: absolute;
+  left: -2.5rem;
+  top: 1.35rem;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--bg-paper);
+  border: 2px solid var(--gold);
+  color: var(--wine);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.78rem;
+  box-shadow: 0 6px 16px rgba(124, 31, 60, 0.14);
+  transition: transform 0.3s var(--ease-spring), background-color 0.3s ease;
+}
+
+.timeline-dot-active {
+  background: linear-gradient(135deg, var(--wine), var(--rose));
+  color: #fffdf9;
+  border-color: transparent;
+  animation: pulseHeart 2.4s ease-in-out infinite;
+}
+
+@keyframes pulseHeart {
+  0%, 100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(190, 82, 112, 0.35); }
+  50% { transform: scale(1.1); box-shadow: 0 0 0 10px rgba(190, 82, 112, 0); }
+}
+
+.timeline-card {
+  background: rgba(255, 253, 249, 0.88);
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--border-subtle);
+  border-radius: 22px;
+  padding: 1.5rem 1.75rem;
+  box-shadow: var(--shadow-soft);
+  transition: transform 0.35s var(--ease-out-expo), box-shadow 0.35s ease, border-color 0.35s ease;
+}
+
+.timeline-item:hover .timeline-card {
+  transform: translateX(6px) translateY(-2px);
+  border-color: var(--border-gold);
+  box-shadow: var(--shadow-card);
+}
+
+.timeline-item:hover .timeline-dot {
+  transform: scale(1.15);
+}
+
+.timeline-card-highlight {
+  background: linear-gradient(135deg, rgba(255, 253, 249, 0.96), rgba(246, 228, 231, 0.55));
+  border-color: var(--border-gold);
+}
+
+.timeline-date {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--gold);
+  margin-bottom: 0.35rem;
+}
+
+.timeline-card h3 {
+  font-family: var(--font-display);
+  font-size: 1.55rem;
+  font-weight: 600;
+  color: var(--wine-dark);
+  margin: 0 0 0.4rem;
+}
+
+.timeline-card p {
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: 0.96rem;
+}
