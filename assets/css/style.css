@@ -1146,7 +1146,7 @@ h3 {
   overflow: hidden;
   transform: translateY(24px);
   box-shadow: var(--shadow-card);
-  transition: opacity 0.45s ease, transform 0.55s var(--ease-out-expo), max-height 0.55s ease, padding 0.45s ease;
+  transition: opacity 0.9s ease, transform 1s var(--ease-out-expo), max-height 1s ease, padding 0.85s ease;
 }
 
 .envelope-stage.is-open .letter-sheet {

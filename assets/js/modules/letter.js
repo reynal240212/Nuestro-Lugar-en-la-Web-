@@ -38,8 +38,8 @@ export function initEnvelopeLetter(prefersReducedMotion) {
 
       setTimeout(() => {
         isAnimating = false;
-      }, prefersReducedMotion ? 10 : 380);
-    }, prefersReducedMotion ? 10 : 420);
+      }, prefersReducedMotion ? 10 : 600);
+    }, prefersReducedMotion ? 10 : 950);
   }
 
   envelope.addEventListener('click', openEnvelope);
