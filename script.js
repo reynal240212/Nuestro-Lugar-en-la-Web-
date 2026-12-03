@@ -14,6 +14,7 @@
     { src: 'img/5.png', alt: 'Fiorella y Reinaldo paseando', caption: 'Cada paseo juntos' },
     { src: 'img/6.png', alt: 'Fiorella y Reinaldo compartiendo una tarde', caption: 'Tardes favoritas' },
     { src: 'img/7.png', alt: 'Fiorella y Reinaldo juntos', caption: 'Siempre nosotros' },
+    { src: 'img/8.jpg', alt: 'Selfie nocturna de Fiorella y Reinaldo', caption: 'Noches contigo' },
   ];
 
   const SUPPORT_NOTES = [
